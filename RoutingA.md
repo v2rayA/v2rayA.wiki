@@ -4,7 +4,7 @@ V2RayA可使用RoutingA语言书写路由，这是一种简易实现的v2ray路�
 
 ### example
 
-```python
+```bash
 # 自定义outbound
 outbound: http(address: 127.0.0.1, port: 8080, user: 'my-username', pass: 'my-password', tag: httpout)
 outbound: socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password", tag: socksout)
