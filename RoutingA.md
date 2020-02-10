@@ -1,6 +1,6 @@
-## RoutingA路由语言(under development)
+## RoutingA(under development)
 
-V2RayA可使用RoutingA语言书写路由，这是一种简易实现的v2ray路由书写语言，它将被编译为v2ray-core所支持的json格式。
+V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它将被编译为v2ray-core所支持的json格式。
 
 ### example
 
