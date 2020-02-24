@@ -197,7 +197,7 @@ Then you can download the installation package in [releases](https://github.com/
 
 ### docker
 
-If docker is available, you can refer to [Docker method](#Docker-method).
+If docker is available, you can refer to [Docker method](#Docker).
 
 ### common method
 
