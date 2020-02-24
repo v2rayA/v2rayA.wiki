@@ -35,6 +35,6 @@
    
 5. **I setup V2RayA on the router. Every time I visit demo, I am informed to input the service address and switch the alternate website. How can I solve it?**
 
-   If the main website [https://v2raya.mzz.pub](https://v2raya.mzz.pub/) has to jump to the alternate address every time, using the alternate website [http: //v.mzz.pub](http://v.mzz.pub/) directly next time is fine.
+   If you visit https website [https://v2raya.mzz.pub](https://v2raya.mzz.pub/) and jump to the alternate website every time, visiting alternate website [http: //v.mzz.pub](http://v.mzz.pub/) directly next time is a good idea.
 
-   You can also deploy GUI on the router.
+   What's more, You can also deploy GUI on the router.

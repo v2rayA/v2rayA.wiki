@@ -1,15 +1,15 @@
-- [Install from apt-source or AUR](#Install from apt-source or AUR)
+- [Install from apt-source or AUR](#Install-from-apt-source-or-AUR)
     - [debian/ubuntu](#debianubuntu)
     - [archlinux/manjaro](#archlinuxmanjaro)
 - [Docker](#Docker)
     - [docker-compose](#docker-compose)
     - [docker](#docker)
-- [Binary file and installation package](#Binary file and installation package)
-- [Compile and run](#Compile and run)
-- [Using on NAS or router](#Using on NAS or router)
+- [Binary file and installation package](#Binary-file-and-installation-package)
+- [Compile and run](#Compile-and-run)
+- [Using on NAS or router](#Using-on-NAS-or-router)
     - [daemon](#daemon)
     - [docker](#docker)
-    - [common method](#common method)
+    - [common method](#common-method)
 
 ## Install from apt-source or AUR
 
@@ -39,7 +39,7 @@ sudo apt-get update
 sudo apt-get install v2raya
 ```
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/%E9%83%A8%E7%BD%B2GUI)).
+With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ### archlinux/manjaro
 
@@ -57,7 +57,7 @@ When yay or yaourt is available, v2raya can be installed conveniently.
 yay v2raya
 ```
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/%E9%83%A8%E7%BD%B2GUI)).
+With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ## Docker
 
@@ -141,7 +141,7 @@ docker run -d \
     v2fly/v2fly-core \
     /bin/sh -c "cp -rfu /usr/bin/v2ray/* /etc/v2ray/ && v2ray -config=/etc/v2ray/config.json"
 ```
-After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/%E9%83%A8%E7%BD%B2GUI)).
+After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ## Binary file and installation package
 
@@ -157,7 +157,7 @@ curl -L -s https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh | su
 
 After preparation, you can download the binary file in [Releases](https://github.com/mzz2017/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/%E9%83%A8%E7%BD%B2GUI)).
+With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ## Compile and run
 
@@ -197,7 +197,7 @@ Then you can download the installation package in [releases](https://github.com/
 
 ### docker
 
-If docker is available, you can refer to [Docker method](#Docker method).
+If docker is available, you can refer to [Docker method](#Docker-method).
 
 ### common method
 
