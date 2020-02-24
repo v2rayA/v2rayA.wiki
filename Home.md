@@ -1,12 +1,14 @@
 Welcome to V2RayA wiki !
 
+[**Usage**](https://github.com/mzz2017/V2RayA/wiki/Usage)
 
+[**使用方法**](https://github.com/mzz2017/V2RayA/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
 **Telegram group: <https://t.me/v2raya>**
 
 
 
-## TODO
+### TODO
 
 + RoutingA
 
