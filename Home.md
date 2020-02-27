@@ -4,11 +4,9 @@ Welcome to V2RayA wiki !
 
 [**使用方法**](https://github.com/mzz2017/V2RayA/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
-**Telegran中文交流群: <https://t.me/v2raya_zh>**
-
 **Telegram group(en): <https://t.me/v2raya>**
 
-
+**Telegram中文交流群: <https://t.me/v2raya_zh>**
 
 ### TODO
 
