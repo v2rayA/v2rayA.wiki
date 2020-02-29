@@ -9,7 +9,7 @@
 - [Using on NAS or router](#Using-on-NAS-or-router)
     - [daemon](#daemon)
     - [docker](#docker)
-    - [common method](#common-method)
+    - [universal approach](#universal-approach)
 
 ## Install from apt-source or AUR
 
@@ -22,7 +22,10 @@ We provide a script to install on Linux:
 > Run the following command to install V2Ray. If yum or apt is available, the script will install unzip and daemon / systemd. They are required to run V2Ray as a service. You need to install them manually if your Linux system doesn't support yum or apt.
 
 ```bash
-curl -L -s https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh | sudo -E bash -s - --source jsdelivr
+# download script
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh
+# install v2ray-core from jsdelivr
+sudo bash go.sh --source jsdelivr
 ```
 
 After the ready：
@@ -43,7 +46,7 @@ With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy i
 
 ### archlinux/manjaro
 
-v2raya is released in AUR, but pacman cannot install software in AUR, so it is recommended to use mainstream yay or yaourt:
+v2raya has been released in AUR, but pacman cannot install software from AUR. So it is recommended to use mainstream yay or yaourt:
 
 ```bash
 # install yay
@@ -152,7 +155,10 @@ We provide a script to install on Linux:
 > Run the following command to install V2Ray. If yum or apt is available, the script will install unzip and daemon / systemd. They are required to run V2Ray as a service. You need to install them manually if your Linux system doesn't support yum or apt.
 
 ```bash
-curl -L -s https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh | sudo -E bash -s - --source jsdelivr
+# download script
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh
+# install v2ray-core from jsdelivr
+sudo bash go.sh --source jsdelivr
 ```
 
 After preparation, you can download the binary file in [Releases](https://github.com/mzz2017/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
@@ -199,7 +205,7 @@ Then you can download the installation package in [releases](https://github.com/
 
 If docker is available, you can refer to [Docker method](#Docker).
 
-### common method
+### universal approach
 
 1. Please install v2ray by yourself and make sure that v2ray and v2ctl are both included in the PATH, otherwise please place the above files in any directory of `echo $PATH`.
 
