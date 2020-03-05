@@ -32,10 +32,10 @@ After the ready：
 
 ```bash
 # add public key
-wget -qO - https://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
+wget -qO - http://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
 
 # add V2RayA's repository
-sudo add-apt-repository 'deb https://apt.v2raya.mzz.pub/ v2raya main'
+sudo add-apt-repository 'deb http://apt.v2raya.mzz.pub/ v2raya main'
 sudo apt-get update
 
 # install V2RayA
