@@ -56,3 +56,32 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 + 暂不支持转义字符 `\`
 + 越早书写的路由规则将被优先匹配
 
+### a practical example
+
+In this example, I'll show you how to use [nondanee/UnblockNeteaseMusic]() to unblock gray music.
+
+1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48)
+
+2. Then, trust this certificate(ca.crt). The method to do this depends on your OS. Just google it.
+
+3. Setup nondanee/unblockneteasemusic:
+
+   ```bash
+   docker run -d -p 8080:8080 -v ~/unblockneteasemusic/server.key:/usr/src/app/server.key -v ~/unblockneteasemusic/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081 -s
+   ```
+
+4. Setup RoutingA:
+
+   ```bash
+   outbound: unblockneteasemusic=http(address:"127.0.0.1",port:"8080")
+   default: proxy
+   domain(domain:music.163.com,domain:api.iplay.163.com)->unblockneteasemusic
+   domain(geosite:cn)->direct
+   domain(geoip:private)->direct
+   domain(geoip:cn)->direct
+   ```
+
+5. Set "Transparent Mode" to "The Same as PAC Mode".
+
+6. Enjoy yourself.
+
