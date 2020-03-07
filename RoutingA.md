@@ -1,10 +1,8 @@
-## RoutingA
-
 You can use RoutingA to write routing, which is a v2ray routing markup language that can be compiled into json format supported by v2ray-core.
 
 V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它可被编译为v2ray-core所支持的json格式。
 
-### example
+## example
 
 ```bash
 # customize outbounds. we support http,socks,freedom
@@ -54,7 +52,7 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 + 暂不支持转义字符 `\`
 + 越早书写的路由规则将被优先匹配
 
-### a practical example
+## a practical example
 
 This example shows you how to use [nondanee/UnblockNeteaseMusic]() to unblock gray music.
 
