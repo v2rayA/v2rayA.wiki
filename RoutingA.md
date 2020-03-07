@@ -58,16 +58,16 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 ### a practical example
 
-In this example, I'll show you how to use [nondanee/UnblockNeteaseMusic]() to unblock gray music.
+This example shows you how to use [nondanee/UnblockNeteaseMusic]() to unblock gray music.
 
-1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48)
+1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48).
 
 2. Then, trust this certificate(ca.crt). The method to do this depends on your OS. Just google it.
 
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 -v ~/unblockneteasemusic/server.key:/usr/src/app/server.key -v ~/unblockneteasemusic/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081 -s
+   docker run -d -p 8080:8080 -v /path/to/server.key:/usr/src/app/server.key -v /path/to/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081 -s
    ```
 
 4. Setup RoutingA:
