@@ -47,12 +47,10 @@ ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
 ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 ```
 
-+ quote can be omitted, but special characters inner can cause exception
-
++ quotes can be omitted, except when special characters are included like `,`  `'` `"` and  `)`
 + not support escape character `\`
 + routing rules written earlier will match earlier
-
-+ 引号可省略，但包含特殊符号时不可省
++ 引号可省略，但包含特殊符号时不可省，如 `,`  `'` `"` 和  `)`
 + 暂不支持转义字符 `\`
 + 越早书写的路由规则将被优先匹配
 
