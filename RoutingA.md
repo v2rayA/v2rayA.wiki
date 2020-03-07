@@ -54,7 +54,7 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 ## a practical example
 
-This example shows you how to use [nondanee/UnblockNeteaseMusic]() to unblock gray music.
+This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock gray music.
 
 1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48).
 
@@ -80,4 +80,3 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic]() to unblock gr
 5. Set "Transparent Mode" to "The Same as PAC Mode".
 
 6. Enjoy yourself.
-
