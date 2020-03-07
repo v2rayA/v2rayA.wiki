@@ -1,0 +1,58 @@
+## RoutingA
+
+You can use RoutingA to write routing, which is a v2ray routing markup language that can be compiled into json format supported by v2ray-core.
+
+V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它可被编译为v2ray-core所支持的json格式。
+
+### example
+
+```bash
+# customize outbounds. we support http,socks,freedom
+# 自定义outbounds，支持http, socks, freedom
+outbound: httpout = http(address: 127.0.0.1, port: 8080, user: 'my-username', pass: 'my-password')
+outbound: socksout = socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
+outbound: special = freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
+
+# set default outbound. let it empty means default is proxy
+# 设置默认outbound，留空意为proxy
+default: httpout
+
+# proxy, block and direct are preset outbounds
+# 预设三个outbounds: proxy, block, direct
+
+# domain rule
+# 域名规则
+domain(domain: v2raya.mzz.pub) -> socksout
+domain(full: dns.google) -> proxy
+domain(contains: facebook) -> proxy
+domain(regexp: \.goo.*\.com$) -> proxy
+domain(geosite: category-ads) -> block
+# IP rule
+# IP规则
+ip(127.0.0.1) -> direct
+ip(192.168.0.0/16) -> direct
+ip(geoip: private) -> direct
+
+# multiple domains
+# 多域名规则
+domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
+# multiple IPs
+# 多IP规则
+ip(1.2.3.4, 9.9.9.9, 223.5.5.5) -> direct
+
+# AND rule
+# 同时满足规则
+ip(geoip:cn) && port(80) && user(m@tuta.io) -> direct
+ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
+ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
+```
+
++ quote can be omitted, but special characters inner can cause exception
+
++ not support escape character `\`
++ routing rules written earlier will match earlier
+
++ 引号可省略，但包含特殊符号时不可省
++ 暂不支持转义字符 `\`
++ 越早书写的路由规则将被优先匹配
+

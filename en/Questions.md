@@ -2,10 +2,6 @@
 
    See issue: <https://github.com/mzz2017/V2RayA/issues/26>
 
-4. **Unable to access some websites in GFWList mode**
-
-   h2y/gfwlist may lost some sites after updating, such as google.com.hk, resulting in inaccessibility. It is not recommended to update if the old version of gfwlist works right. Moreover, gfwlist mode is not recommended.
-   
 5. **How do I control the life cycle of v2raya service after installation?**
 
    ```shell
