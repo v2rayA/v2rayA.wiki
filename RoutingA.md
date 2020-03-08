@@ -73,8 +73,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    default: proxy
    domain(domain:music.163.com,domain:api.iplay.163.com)->unblockneteasemusic
    domain(geosite:cn)->direct
-   domain(geoip:private)->direct
-   domain(geoip:cn)->direct
+   ip(geoip:private,geoip:cn)->direct
    ```
 
 5. Set "Transparent Mode" to "The Same as PAC Mode".
