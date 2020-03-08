@@ -18,6 +18,8 @@ Welcome to V2RayA wiki !
 
 + Log
 + Switch SSR library to shadowsocks/go-shadowsocks2
++ Embedded v2ray-core
++ TUN device
 
 **Welcome to translate. Related files locate in `gui/locales` and branch dev is latest.**
 
