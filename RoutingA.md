@@ -62,7 +62,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 
    If you want to make it also works on apple devices in LAN, open [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
 
-   Android devices need to modify the network setting you connect (such as WLAN and APN) and set proxy to port 20172.
+   Android devices need to modify the network setting you connect (such as WLAN and APN) and set proxy to port 20172. Or if you have root privileges, you can try adding the certificate to **SYSTEM** root cert list (not USER one) [UnblockNeteaseMusic#423](https://github.com/nondanee/UnblockNeteaseMusic/issues/423#issuecomment-596621392)
 
 3. Setup nondanee/unblockneteasemusic:
 
