@@ -77,7 +77,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    default: proxy
    domain(domain:music.126.net)->direct
    domain(domain:music.163.com,domain:mam.netease.com,domain:hz.netease.com,full: api.iplay.163.com)->unblockneteasemusic
-   ip(59.111.181.60/32, 223.252.199.66/32, 223.252.199.67/32, 59.111.160.195/32, 59.111.160.197/32, 59.111.181.35/32, 59.111.181.38/32, 39.105.63.80/32, 47.100.127.239/32, 118.24.63.156/32, 193.112.159.225/32, 59.111.181.155/32, 115.236.118.33/32, 59.111.128.0/17, 115.236.112.0/20, 223.252.192.0/19, 101.71.154.241/32)->unblockneteasemusic
+   ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
    ip(geoip:private, geoip:cn)->direct
    ```
