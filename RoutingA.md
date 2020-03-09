@@ -63,7 +63,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 -v /path/to/server.key:/usr/src/app/server.key -v /path/to/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081 -s
+   docker run -d -p 8080:8080 -v /path/to/server.key:/usr/src/app/server.key -v /path/to/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081
    ```
 
 4. Setup RoutingA:
