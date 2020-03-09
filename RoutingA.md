@@ -56,11 +56,11 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock gray music.
 
-1. First, download the [certificate](https://raw.githubusercontent.com/nondanee/UnblockNeteaseMusic/master/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
+1. First, download the [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
 
 2. Then, trust this certificate. The method to do this depends on what Linux you use and, just google it.
 
-   If you want to make it also works on apple devices in LAN, open [certificate](https://raw.githubusercontent.com/nondanee/UnblockNeteaseMusic/master/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
+   If you want to make it also works on apple devices in LAN, open [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
 
    Android devices don't need to do that.
 
