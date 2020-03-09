@@ -56,14 +56,14 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock gray music.
 
-1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48).
+1. First, download the [certificate](https://raw.githubusercontent.com/nondanee/UnblockNeteaseMusic/master/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
 
-2. Then, trust this certificate(ca.crt). The method to do this depends on your OS. Just google it.
+2. Then, trust this certificate. The method to do this depends on what Linux you use and, just google it. If you want to make it also works on apple devices in LAN, open [certificate](https://raw.githubusercontent.com/nondanee/UnblockNeteaseMusic/master/ca.crt) in Safari and install it in Settings-General-Profile.
 
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 -v /path/to/server.key:/usr/src/app/server.key -v /path/to/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081
+   docker run -d -p 8080:8080 nondanee/unblockneteasemusic -p 8080:8081 -s
    ```
 
 4. Setup RoutingA:
@@ -71,8 +71,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    ```bash
    outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
    default: proxy
-   domain(domain: music.163.com, domain: man.netease.com, domain: music.126.net, full: api.iplay.163.com, full: ac.dun.163yun.com)->unblockneteasemusic
-   ip(59.111.181.60/32, 223.252.199.66/32, 223.252.199.67/32, 59.111.160.195/32, 59.111.160.197/32, 59.111.181.35/32, 59.111.181.38/32, 39.105.63.80/32, 47.100.127.239/32, 118.24.63.156/32, 193.112.159.225/32, 59.111.181.155/32, 115.236.118.33/32, 59.111.128.0/17, 115.236.112.0/20, 223.252.192.0/19, 101.71.154.241/32)->unblockneteasemusic
+   domain(domain: music.163.com, domain: mam.netease.com, domain: hz.netease.com, full: api.iplay.163.com)->unblockneteasemusic
    domain(geosite:cn)->direct
    ip(geoip:private, geoip:cn)->direct
    ```
