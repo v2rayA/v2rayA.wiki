@@ -69,11 +69,12 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 4. Setup RoutingA:
 
    ```bash
-   outbound: unblockneteasemusic=http(address:"127.0.0.1",port:"8080")
+   outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
    default: proxy
-   domain(domain:music.163.com,domain:api.iplay.163.com)->unblockneteasemusic
+   domain(domain: music.163.com, doman: man.netease.com, domain: music.126.net, full: api.iplay.163.com, full: ac.dun.163yun.com)->unblockneteasemusic
+   ip(59.111.181.60/32, 223.252.199.66/32, 223.252.199.67/32, 59.111.160.195/32, 59.111.160.197/32, 59.111.181.35/32, 59.111.181.38/32, 39.105.63.80/32, 47.100.127.239/32, 118.24.63.156/32, 193.112.159.225/32, 59.111.181.155/32, 115.236.118.33/32, 59.111.128.0/17, 115.236.112.0/20, 223.252.192.0/19, 101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
-   ip(geoip:private,geoip:cn)->direct
+   ip(geoip:private, geoip:cn)->direct
    ```
 
 5. Set "Transparent Mode" to "The Same as PAC Mode".
