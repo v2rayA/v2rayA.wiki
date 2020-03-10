@@ -67,7 +67,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 --name unblock nondanee/unblockneteasemusic -p 8080:8081 -e https://music.163.com
+   docker run -d -p 8080:8080 --restart always --name unblock nondanee/unblockneteasemusic -p 8080:8081 -e https://music.163.com
    ```
 
 4. Setup RoutingA:
