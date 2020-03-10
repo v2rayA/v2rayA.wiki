@@ -62,7 +62,9 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 
    If you want to make it also works on apple devices in LAN, open [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
 
-   Android devices need to modify the network setting you connect (such as WLAN and APN) and set proxy to port 20172. Or if you have root privileges, you can try adding the certificate to **SYSTEM** root cert list (not USER one) [UnblockNeteaseMusic#423](https://github.com/nondanee/UnblockNeteaseMusic/issues/423#issuecomment-596621392)
+   ~~Android devices need to modify the network setting you connect (such as WLAN and APN) and set proxy to port 20172. Or if you have root privileges, you can try adding the certificate to **SYSTEM** root cert list (not USER one) [UnblockNeteaseMusic#423](https://github.com/nondanee/UnblockNeteaseMusic/issues/423#issuecomment-596621392)~~
+
+   Fortunately, no additional operations need to do for Android devices.
 
 3. Setup nondanee/unblockneteasemusic:
 
@@ -76,6 +78,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
    default: proxy
    domain(domain:music.126.net)->direct
+   domain(regexp:clientlog[^\.]*.music.163.com)->block
    domain(domain:music.163.com,domain:mam.netease.com,domain:hz.netease.com,full: api.iplay.163.com)->unblockneteasemusic
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
