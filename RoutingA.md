@@ -11,8 +11,8 @@ outbound: httpout = http(address: 127.0.0.1, port: 8080, user: 'my-username', pa
 outbound: socksout = socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
 outbound: special = freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
 
-# set default outbound. let it empty means default is proxy
-# 设置默认outbound，留空意为proxy
+# set default outbound. unset it means proxy
+# 设置默认outbound，不设置则默认为proxy
 default: httpout
 
 # proxy, block and direct are preset outbounds
@@ -56,24 +56,33 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock gray music.
 
-1. First, [sign a certificate](https://github.com/nondanee/UnblockNeteaseMusic/issues/48).
+1. First, download the [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
 
-2. Then, trust this certificate(ca.crt). The method to do this depends on your OS. Just google it.
+2. Then, trust this certificate. The method to do this depends on what Linux you use and, just google it.
+
+   If you want to make it also works on apple devices in LAN, open [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
+
+   ~~Android devices need to modify the network setting you connect (such as WLAN and APN) and set proxy to port 20172. Or if you have root privileges, you can try adding the certificate to **SYSTEM** root cert list (not USER one) [UnblockNeteaseMusic#423](https://github.com/nondanee/UnblockNeteaseMusic/issues/423#issuecomment-596621392)~~
+
+   Fortunately, no additional operations need to do for Android devices.
 
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 -v /path/to/server.key:/usr/src/app/server.key -v /path/to/server.crt:/usr/src/app/server.crt nondanee/unblockneteasemusic -p 8080:8081 -s
+   docker run -d -p 8080:8080 --restart always --name unblock nondanee/unblockneteasemusic -p 8080:8081 -e https://music.163.com
    ```
 
 4. Setup RoutingA:
 
    ```bash
-   outbound: unblockneteasemusic=http(address:"127.0.0.1",port:"8080")
+   outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
    default: proxy
-   domain(domain:music.163.com,domain:api.iplay.163.com)->unblockneteasemusic
+   domain(domain:music.126.net)->direct
+   domain(regexp:clientlog[^\.]*.music.163.com)->block
+   domain(domain:music.163.com,domain:mam.netease.com,domain:hz.netease.com,full: api.iplay.163.com)->unblockneteasemusic
+   ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
-   ip(geoip:private,geoip:cn)->direct
+   ip(geoip:private, geoip:cn)->direct
    ```
 
 5. Set "Transparent Mode" to "The Same as PAC Mode".
