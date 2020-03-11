@@ -74,7 +74,7 @@ docker run -d \
 	--restart=always \
 	--privileged \
 	--network=host \
-	--name v2raya_backend \
+	--name v2raya \
 	mzz2017/v2raya:stable
 ```
 
