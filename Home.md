@@ -1,18 +1,12 @@
-Welcome to V2RayA wiki !
+V2RayA is a Linux graphical web UI of V2Ray.
 
-[**Usage**](https://github.com/mzz2017/V2RayA/wiki/Usage)
+Telegram group(en): <https://t.me/v2raya>
 
-**Telegram group(en): <https://t.me/v2raya>**
+Other languages：[简体中文](Home_zh)
 
+### Getting Started
 
-
-欢迎来到V2RayA wiki
-
-[**使用方法**](https://github.com/mzz2017/V2RayA/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-
-**Telegram中文交流群: <https://t.me/v2raya_zh>**
-
-
+We provide a variety of installation methods, see [Usage](Usage).
 
 ### TODO
 

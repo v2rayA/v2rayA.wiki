@@ -40,7 +40,7 @@ ip(1.2.3.4, 9.9.9.9, 223.5.5.5) -> direct
 
 # AND rule
 # 同时满足规则
-ip(geoip:cn) && port(80) && user(m@tuta.io) -> direct
+ip(geoip:cn) && port(80) && user(mzz2017@tuta.io) -> direct
 ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
 ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 ```
