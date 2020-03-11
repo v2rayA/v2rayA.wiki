@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/mzz2017/V2RayA/master/gui/src/assets/logo2.png)
 
-[主页](Home_zh) | [Home](Home)
+[Wiki首页](Home_zh) | [Home](Home)
 
 [使用方法](使用方法) | [Usage](Usage)
 
