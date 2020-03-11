@@ -2,7 +2,7 @@ V2RayA is a Linux graphical web UI of V2Ray.
 
 Telegram group(en): <https://t.me/v2raya>
 
-Other languages：[简体中文](Home_zh)
+Other languages: [简体中文](Home_zh)
 
 ### Getting Started
 

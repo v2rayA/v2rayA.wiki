@@ -2,8 +2,8 @@
     - [debian/ubuntu](#debianubuntu)
     - [archlinux/manjaro](#archlinuxmanjaro)
 - [Docker](#Docker)
-    - [docker-compose](#docker-compose)
     - [docker](#docker)
+    - [docker-compose](#docker-compose)
 - [Binary file and installation package](#Binary-file-and-installation-package)
 - [Compile and run](#Compile-and-run)
 - [Using on NAS or router](#Using-on-NAS-or-router)
@@ -64,6 +64,39 @@ With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy i
 
 ## Docker
 
+### docker
+
+Deploy using docker command.
+
+```bash
+# run v2raya
+docker run -d \
+	--restart=always \
+	--privileged \
+	--network=host \
+	--name v2raya_backend \
+	mzz2017/v2raya:stable
+```
+
+After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+
+---
+
+If you're using MacOSX or other environment does not support host mode, you can not use "transparent proxy" in this case, docker command will be slightly different:
+
+```bash
+# run v2raya
+docker run -d \
+    -p 2017:2017 \
+    -p 20170-20172:20170-20172 \
+    -p 12345:12345 \
+    --restart=always \
+    --privileged \
+    --name v2raya_backend \
+    mzz2017/v2raya:stable
+```
+After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+
 ### docker-compose
 
 Pull the source code and deploy using docker-compose.
@@ -73,77 +106,9 @@ git clone --depth=1 https://github.com/mzz2017/V2RayA.git
 cd V2RayA
 docker-compose up -d --build
 ```
+
 If prompted `ERROR: ...Connot start service...container...is not running`, try adding argument`-V`
 
-### docker
-
-Deploy using docker command.
-
-```bash
-# pull stable version of v2raya
-docker pull mzz2017/v2raya:stable
-# pull latest version of v2ray
-docker pull v2fly/v2fly-core
-
-# create volume to share data
-docker volume create v2raya_shared-data
-
-# run v2raya
-docker run -d \
-	--restart=always \
-	--privileged \
-	--network=host \
-	-v v2raya_shared-data:/etc/v2ray \
-	--name v2raya_backend \
-	mzz2017/v2raya:stable
-
-# run v2ray
-docker run -d \
-	--restart=always \
-	--privileged \
-	--network=host \
-	--pid=container:v2raya_backend \
-	-v v2raya_shared-data:/etc/v2ray \
-	--env V2RAY_LOCATION_ASSET=/etc/v2ray \
-	--name v2raya_v2ray \
-	v2fly/v2fly-core \
-	sh -c "cp -rfu /usr/bin/v2ray/* /etc/v2ray/ && v2ray -config=/etc/v2ray/config.json"
-```
-
-If you're using MacOSX or other environment does not support host mode, you can not use "transparent proxy" in this case, docker command will be slightly different:
-
-```bash
-# pull stable version of v2raya
-docker pull mzz2017/v2raya:stable
-# pull latest version of v2ray
-docker pull v2fly/v2fly-core
-
-# create volume to share data
-docker volume create v2raya_shared-data
-
-# run v2raya
-docker run -d \
-    -p 2017:2017 \
-    -p 20170-20172:20170-20172 \
-    -p 12345:12345 \
-    --restart=always \
-    --privileged \
-    -v v2raya_shared-data:/etc/v2ray \
-    --name v2raya_backend \
-    mzz2017/v2raya:stable
-    
-# run v2ray
-docker run -d \
-    --restart=always \
-    --privileged \
-    --pid=container:v2raya_backend \
-    --network=container:v2raya_backend \
-    -v v2raya_shared-data:/etc/v2ray \
-    --env V2RAY_LOCATION_ASSET=/etc/v2ray \
-    --name v2raya_v2ray \
-    v2fly/v2fly-core \
-    /bin/sh -c "cp -rfu /usr/bin/v2ray/* /etc/v2ray/ && v2ray -config=/etc/v2ray/config.json"
-```
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ## Binary file and installation package
