@@ -176,6 +176,6 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 2. Download the latest version binary file corresponding to the CPU architecture in [releases](https://github.com/mzz2017/V2RayA/releases), or cross compile yourself.
 
-3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=common`. The meaning of the above arguments can be found with `v2raya --help`.
+3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=universal`. The meaning of the above arguments can be found with `v2raya --help`.
 
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
