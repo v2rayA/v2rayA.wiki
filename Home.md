@@ -10,7 +10,7 @@ We provide a variety of installation methods, see [Usage](Usage).
 
 ### TODO
 
-+ replace json configuration with SQLite3
++ Replace json configuration with SQLite3
 + Switch SSR library to shadowsocks/go-shadowsocks2
 + Embedded v2ray-core
 + TUN device
