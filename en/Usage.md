@@ -75,7 +75,7 @@ docker run -d \
 	--privileged \
 	--network=host \
 	--name v2raya \
-	mzz2017/v2raya:0.6.8.4
+	mzz2017/v2raya:0.6.8.5
 ```
 
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
@@ -93,7 +93,7 @@ docker run -d \
     --restart=always \
     --privileged \
     --name v2raya_backend \
-    mzz2017/v2raya:0.6.8.4
+    mzz2017/v2raya:0.6.8.5
 ```
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
