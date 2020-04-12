@@ -3,7 +3,6 @@
 ## 使用docker一键部署
 
 ```
-docker pull mzz2017/v2raya-gui
 docker run --name v2raya-gui -d --restart=always -p <port>:80 mzz2017/v2raya-gui
 ```
 
