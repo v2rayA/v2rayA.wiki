@@ -12,6 +12,7 @@ We provide a variety of installation methods, see [Usage](Usage).
 
 + Configurable DNS
 + Replace json configuration with SQLite3
++ Support trojan, icmptunnel protocols
 + Switch SSR library to shadowsocks/go-shadowsocks2
 + Embedded v2ray-core
 + TUN device
