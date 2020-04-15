@@ -8,7 +8,7 @@ V2RayA是一个V2Ray Linux web GUI。
 
 ### 待开发
 
-+ Log
++ 可配置的DNS地址
 + 将SSR依赖库切换至shadowsocks/go-shadowsocks2
 + 内嵌v2ray-core
 + TUN设备透明代理

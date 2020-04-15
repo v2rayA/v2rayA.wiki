@@ -10,7 +10,7 @@ We provide a variety of installation methods, see [Usage](Usage).
 
 ### TODO
 
-+ Log
++ Configurable DNS
 + Switch SSR library to shadowsocks/go-shadowsocks2
 + Embedded v2ray-core
 + TUN device
