@@ -23,7 +23,7 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh --source jsdelivr
 ```
@@ -74,8 +74,8 @@ docker run -d \
 	--restart=always \
 	--privileged \
 	--network=host \
-	--name v2raya_backend \
-	mzz2017/v2raya:stable
+	--name v2raya \
+	mzz2017/v2raya:0.6.8.5
 ```
 
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
@@ -93,7 +93,7 @@ docker run -d \
     --restart=always \
     --privileged \
     --name v2raya_backend \
-    mzz2017/v2raya:stable
+    mzz2017/v2raya:0.6.8.5
 ```
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
@@ -121,7 +121,7 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@0.6.7.1/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh --source jsdelivr
 ```
@@ -176,6 +176,6 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 2. Download the latest version binary file corresponding to the CPU architecture in [releases](https://github.com/mzz2017/V2RayA/releases), or cross compile yourself.
 
-3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=common`. The meaning of the above arguments can be found with `v2raya --help`.
+3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=universal`. The meaning of the above arguments can be found with `v2raya --help`.
 
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
