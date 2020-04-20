@@ -75,6 +75,8 @@ docker run -d \
 	--privileged \
 	--network=host \
 	--name v2raya \
+	-v /etc/v2raya:/etc/v2raya \
+	-e V2RAYA_CONFIG=/etc/v2raya/v2raya.json \
 	mzz2017/v2raya:0.7.0
 ```
 
@@ -87,13 +89,15 @@ If you're using MacOSX or other environment does not support host mode, you can 
 ```bash
 # run v2raya
 docker run -d \
-    -p 2017:2017 \
-    -p 20170-20172:20170-20172 \
-    -p 12345:12345 \
-    --restart=always \
-    --privileged \
-    --name v2raya_backend \
-    mzz2017/v2raya:0.7.0
+	-p 2017:2017 \
+	-p 20170-20172:20170-20172 \
+	-p 12345:12345 \
+	--restart=always \
+	--privileged \
+	--name v2raya \
+	-v /etc/v2raya:/etc/v2raya \
+	-e V2RAYA_CONFIG=/etc/v2raya/v2raya.json \
+	mzz2017/v2raya:0.7.0
 ```
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
