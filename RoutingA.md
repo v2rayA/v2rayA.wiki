@@ -85,6 +85,6 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    ip(geoip:private, geoip:cn)->direct
    ```
 
-5. Set "Transparent Mode" to "The Same as PAC Mode".
+5. Set "Transparent Proxy" to "The Same as the Rule Port" ("The Same as PAC Mode" in old version).
 
 6. Enjoy yourself.
