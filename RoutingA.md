@@ -11,7 +11,7 @@ outbound: httpout = http(address: 127.0.0.1, port: 8080, user: 'my-username', pa
 outbound: socksout = socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
 outbound: special = freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
 
-# set default outbound. unset it means proxy
+# set default outbound. unsetting it means proxy
 # 设置默认outbound，不设置则默认为proxy
 default: httpout
 
