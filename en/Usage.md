@@ -46,11 +46,12 @@ With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy i
 
 ### archlinux/manjaro
 
-v2raya has been released in AUR, but pacman cannot install software from AUR. So it is recommended to use mainstream yay or yaourt:
+v2raya has been released in AUR:
 
 ```bash
-# install yay
-sudo pacman -Sy yay
+git clone https://aur.archlinux.org/v2raya-bin.git
+cd v2raya-bin
+makepkg -si
 ```
 
 When yay or yaourt is available, v2raya can be installed conveniently.
