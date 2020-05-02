@@ -54,13 +54,6 @@ cd v2raya-bin
 makepkg -si
 ```
 
-When yay or yaourt is available, v2raya can be installed conveniently.
-
-```bash
-# assume command yay is available
-yay v2raya
-```
-
 With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
 ## Docker
