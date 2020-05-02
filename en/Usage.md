@@ -49,9 +49,8 @@ With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy i
 v2raya has been released in AUR:
 
 ```bash
-git clone https://aur.archlinux.org/v2raya-bin.git
-cd v2raya-bin
-makepkg -si
+git clone https://aur.archlinux.org/v2raya-bin.git /tmp/v2raya-bin
+cd /tmp/v2raya-bin && makepkg -si
 ```
 
 With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
