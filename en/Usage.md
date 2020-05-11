@@ -54,7 +54,7 @@ cd /tmp/v2raya-bin
 makepkg -si
 ```
 
-If it fails, run `sudo pacman -S base-devel` and try again.
+If it fails when running makepkg, run `sudo pacman -S base-devel` and try again.
 
 With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
 
