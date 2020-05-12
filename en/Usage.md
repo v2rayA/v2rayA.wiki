@@ -87,7 +87,7 @@ If you're using MacOSX or other environment does not support host mode, you can 
 docker run -d \
 	-p 2017:2017 \
 	-p 20170-20172:20170-20172 \
-	-p 12345:12345 \
+	-p 32345:32345 \
 	--restart=always \
 	--privileged \
 	--name v2raya \
