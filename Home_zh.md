@@ -11,7 +11,7 @@ V2RayA是一个V2Ray Linux web GUI。
 + 可配置的DNS地址
 + 使用SQLite替换json配置文件
 + 提供socks5和http端口的身份认证
-+ 将SSR依赖库切换至shadowsocks/go-shadowsocks2
++ 实现simple-obfs插件
 + 内嵌v2ray-core
 + TUN设备透明代理
 
