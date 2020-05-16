@@ -17,5 +17,5 @@ We provide a variety of installation methods, see [Usage](Usage).
 + Embedded v2ray-core
 + TUN device
 
-**Welcome to translate. Related files locate in `gui/locales` and branch dev is latest.**
+**Welcome to translate. Related files locate in `gui/src/locales` and branch dev is latest.**
 
