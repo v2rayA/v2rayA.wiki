@@ -13,7 +13,7 @@ We provide a variety of installation methods, see [Usage](Usage).
 + Configurable DNS
 + Replace json configuration with SQLite3
 + Authentication of socks5 and http ports
-+ Switch SSR library to shadowsocks/go-shadowsocks2
++ Implement simple-obfs plugin
 + Embedded v2ray-core
 + TUN device
 
