@@ -54,7 +54,7 @@ ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
 ## a practical example
 
-This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock "gray music" of NeteaseMusic.
+This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock "gray songs" of NeteaseMusic.
 
 1. First, download the [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
 
