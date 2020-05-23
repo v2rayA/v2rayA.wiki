@@ -102,7 +102,7 @@ After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [depl
 Pull the source code and deploy using docker-compose.
 
 ```bash
-git clone --depth=1 https://github.com/mzz2017/V2RayA.git
+git clone https://github.com/mzz2017/V2RayA.git
 cd V2RayA
 docker-compose up -d --build
 ```
