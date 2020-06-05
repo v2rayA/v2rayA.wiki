@@ -11,7 +11,6 @@ We provide a variety of installation methods, see [Usage](Usage).
 ### TODO
 
 + Configurable DNS
-+ Replace json configuration with SQLite3
 + Authentication of socks5 and http ports
 + Implement simple-obfs plugin
 + Embedded v2ray-core
