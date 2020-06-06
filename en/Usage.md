@@ -72,7 +72,6 @@ docker run -d \
 	--network=host \
 	--name v2raya \
 	-v /etc/v2raya:/etc/v2raya \
-	-e V2RAYA_CONFIG=/etc/v2raya/v2raya.json \
 	mzz2017/v2raya
 ```
 
