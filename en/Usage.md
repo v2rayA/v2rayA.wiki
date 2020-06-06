@@ -91,7 +91,6 @@ docker run -d \
 	--privileged \
 	--name v2raya \
 	-v /etc/v2raya:/etc/v2raya \
-	-e V2RAYA_CONFIG=/etc/v2raya/v2raya.json \
 	mzz2017/v2raya
 ```
 After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
