@@ -79,14 +79,13 @@ After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [depl
 
 ---
 
-If you're using MacOSX or other environment does not support host mode, you can not use "transparent proxy" in this case, docker command will be slightly different:
+If you're using MacOSX or other environment does not support host mode, you **can not use "transparent proxy" in this case**, docker command will be slightly different:
 
 ```bash
 # run v2raya
 docker run -d \
 	-p 2017:2017 \
 	-p 20170-20172:20170-20172 \
-	-p 32345:32345 \
 	--restart=always \
 	--privileged \
 	--name v2raya \
