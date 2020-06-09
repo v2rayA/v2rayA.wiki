@@ -83,7 +83,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
    default: proxy
    domain(domain:music.126.net)->direct
-   # The next line is for android devices
+   # The next line is for android devices, remove it if you don't use android because it may affects the listening record.
    domain(regexp:clientlog\d*.music.163.com)->block
    domain(domain:music.163.com,domain:mam.netease.com,domain:hz.netease.com,full: api.iplay.163.com)->unblockneteasemusic
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
