@@ -21,6 +21,6 @@
    
 5. **How can I make docker traffic also proxied?**
 
-   Just turn on enhanced mode.
+   Just turn on enhanced mode. (v0.7.1.1+)
 
    With enhanced mode on, v2rayA will proxy all TCP traffic, including docker traffic, but will not proxy UDP traffic. Preventing dns pollution will be achieved by intercepting the polluted domain and resolving it remotely.
