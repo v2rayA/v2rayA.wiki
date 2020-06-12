@@ -74,13 +74,13 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 3. Setup nondanee/unblockneteasemusic:
 
    ```bash
-   docker run -d -p 8080:8080 --restart always --name unblock nondanee/unblockneteasemusic -p 8080:8081 -e https://music.163.com
+   docker run -d -p 18080:8080 --restart always --name unblock nondanee/unblockneteasemusic -p 8080:8081 -e https://music.163.com
    ```
 
 4. Setup RoutingA:
 
    ```bash
-   outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"8080")
+   outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"18080")
    default: proxy
    domain(domain:music.126.net)->direct
    # The next line is for android devices, remove it if you don't use android because it may affects the song-listening record.
