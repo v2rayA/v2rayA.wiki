@@ -5,18 +5,8 @@
 5. **How do I control the life cycle of v2raya service after installation?**
 
    ```shell
-   # autostart on boot
-   systemctl enable v2raya
-   # cancel autostart
-   systemctl disable v2raya
-   # start service
-   systemctl start v2raya
-   # stop service
-   systemctl stop v2raya
-   # restart service
-   systemctl restart v2raya
-   # view status
-   systemctl status v2raya
+   # autostart on boot / cancel autostart / start service / stop service / restart service / view status
+   systemctl enable/disable/start/stop/restart/status v2raya
    # view logs
    journalctl -u v2raya
    ```
@@ -29,8 +19,8 @@
    sudo v2raya --reset-password
    ```
    
-5. **I setup V2RayA on the router. Every time I visit demo, I am informed to input the service address and switch the alternate website. How can I solve it?**
+5. **How can I make docker traffic also proxied?**
 
-   If you visit https website [https://v2raya.mzz.pub](https://v2raya.mzz.pub/) and jump to the alternate website every time, visiting alternate website [http: //v.mzz.pub](http://v.mzz.pub/) directly next time is a good idea.
+   Just turn on enhanced mode.
 
-   What's more, You can also deploy GUI on the router.
+   With enhanced mode on, v2rayA will proxy all TCP traffic, including docker traffic, but will not proxy UDP traffic. Preventing dns pollution will be achieved by intercepting the polluted domain and resolving it remotely.
