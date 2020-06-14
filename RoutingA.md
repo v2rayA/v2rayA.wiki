@@ -50,6 +50,8 @@ ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
 ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 ```
 
+Check the [*[V2Ray-Routing]*](https://www.v2fly.org/en/configuration/routing.html) for related concepts
+
 + quotes can be omitted, except when special characters are included like `,`  `'` `"` and  `)`
 + not support escape character `\`
 + routing rules written earlier will be matched earlier
