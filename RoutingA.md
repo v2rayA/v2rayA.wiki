@@ -65,7 +65,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 
 1. First, download the [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) provided by the author of nondanee/UnblockNeteaseMusic.
 
-2. Then, trust this certificate. The method to do this depends on what Linux you use and, just google it. [[manjaro]](https://forum.manjaro.org/t/how-do-i-import-a-trusted-root-certificate/35920) [[ubuntu]](https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu)
+2. Then, trust this certificate. The method to do this depends on what Linux you use and, just google it. [[manjaro]](https://forum.manjaro.org/t/where-to-place-self-signed-certificate-for-transparent-proxy-when-running-yaourt/35739) [[ubuntu]](https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu)
 
    If you want to make it also works on apple devices in LAN, open [certificate](https://cdn.jsdelivr.net/gh/nondanee/UnblockNeteaseMusic@latest/ca.crt) in Safari and install it in Settings-General-Profile(设置-通用-描述文件). After that, trust the certificate in Settings-General-About-Certificate Trust Settings(设置-通用-关于本机-证书信任设置).
 
