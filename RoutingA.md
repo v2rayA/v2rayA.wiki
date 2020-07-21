@@ -96,3 +96,4 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 5. Set "Transparent Proxy" to "The Same as the Rule Port" ("The Same as PAC Mode" in old version).
 
 6. Enjoy yourself.
+   **Notice: make sure enhanced mode off due to compatibility**
