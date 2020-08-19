@@ -9,7 +9,6 @@ V2RayA是一个V2Ray Linux web GUI。
 ### 待开发
 
 + 实现simple-obfs插件
-+ 整合前端静态页面到2017端口
 + 内嵌v2ray-core
 + TUN设备透明代理
 
