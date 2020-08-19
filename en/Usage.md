@@ -42,7 +42,7 @@ sudo apt-get update
 sudo apt-get install v2raya
 ```
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ### archlinux/manjaro
 
@@ -56,7 +56,7 @@ makepkg -si
 
 If it fails when running makepkg, run `sudo pacman -S base-devel` and try again.
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ## Docker
 
@@ -75,7 +75,7 @@ docker run -d \
 	mzz2017/v2raya
 ```
 
-After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ---
 
@@ -91,7 +91,7 @@ docker run -d \
 	-v /etc/v2raya:/etc/v2raya \
 	mzz2017/v2raya
 ```
-After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ### docker-compose
 
@@ -105,7 +105,7 @@ docker-compose up -d --build
 
 If prompted `ERROR: ...Connot start service...container...is not running`, try adding argument`-V`
 
-After deployment, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ## Binary file and installation package
 
@@ -124,7 +124,7 @@ sudo bash go.sh --source jsdelivr
 
 After preparation, you can download the binary file in [Releases](https://github.com/mzz2017/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
 
-With V2RayA service running, visit [GUI demo](https://v2raya.mzz.pub) to enjoy it (or [deploy GUI](https://github.com/mzz2017/V2RayA/wiki/Deploy-GUI)).
+With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ## Compile and run
 
