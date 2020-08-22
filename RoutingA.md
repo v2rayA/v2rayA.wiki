@@ -84,7 +84,9 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    **based on "Proxy except CN Sites"**（基于大陆白名单模式）：
    ```bash
    outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"18080")
+
    default: proxy
+
    domain(domain:music.126.net)->direct
    # The next line is for android devices, remove it if you don't use android because it may affects the song-listening record.
    domain(regexp:clientlog\d*.music.163.com)->block
@@ -93,12 +95,16 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32) && source(172.16.0.0/12)->direct
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
+
    ip(geoip:private, geoip:cn)->direct
+
    ```
    **based on "Proxy Only GFWList"**（基于GFWList模式）：
    ```bash
    outbound: unblockneteasemusic = http(address:"127.0.0.1", port:"18080")
+
    default: direct
+
    domain(domain:music.126.net)->direct
    # The next line is for android devices, remove it if you don't use android because it may affects the song-listening record.
    domain(regexp:clientlog\d*.music.163.com)->block
@@ -107,8 +113,9 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32) && source(172.16.0.0/12)->direct
    ip(39.105.63.80/32,47.100.127.239/32,118.24.63.156/32,193.112.159.225/32,59.111.128.0/17,115.236.112.0/20,223.252.192.0/19,101.71.154.241/32)->unblockneteasemusic
    domain(geosite:cn)->direct
-   ip(geoip:private, geoip:cn)->direct
+
    domain(geosite:geolocation-!cn)->proxy
+
    ```
 
 
