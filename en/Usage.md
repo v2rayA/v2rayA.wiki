@@ -23,7 +23,7 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/v2rayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh
 ```
@@ -117,7 +117,7 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/mzz2017/v2rayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh
 ```
