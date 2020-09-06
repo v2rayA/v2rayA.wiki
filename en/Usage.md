@@ -25,7 +25,7 @@ We provide a script to install on Linux:
 # download script
 curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
 # install v2ray-core from jsdelivr
-sudo bash go.sh --source jsdelivr
+sudo bash go.sh
 ```
 
 After the ready：
@@ -119,7 +119,7 @@ We provide a script to install on Linux:
 # download script
 curl -O https://cdn.jsdelivr.net/gh/mzz2017/V2RayA@master/install/go.sh
 # install v2ray-core from jsdelivr
-sudo bash go.sh --source jsdelivr
+sudo bash go.sh
 ```
 
 After preparation, you can download the binary file in [Releases](https://github.com/mzz2017/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
