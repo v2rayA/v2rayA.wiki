@@ -23,7 +23,7 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/v2rayA@master/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/v2rayA/v2rayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh
 ```
@@ -98,7 +98,7 @@ With V2RayA service running, visit the port 2017 to enjoy it (such as http://loc
 Pull the source code and deploy using docker-compose.
 
 ```bash
-git clone https://github.com/mzz2017/V2RayA.git
+git clone https://github.com/v2rayA/V2RayA.git
 cd V2RayA
 docker-compose up -d --build
 ```
@@ -117,12 +117,12 @@ We provide a script to install on Linux:
 
 ```bash
 # download script
-curl -O https://cdn.jsdelivr.net/gh/mzz2017/v2rayA@master/install/go.sh
+curl -O https://cdn.jsdelivr.net/gh/v2rayA/v2rayA@master/install/go.sh
 # install v2ray-core from jsdelivr
 sudo bash go.sh
 ```
 
-After preparation, you can download the binary file in [Releases](https://github.com/mzz2017/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
+After preparation, you can download the binary file in [Releases](https://github.com/v2rayA/V2RayA/releases) to start the V2RayA service, or download the installation package for installation.
 
 With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
@@ -133,7 +133,7 @@ You can also choose to pull the source code, compile and run as a binary file:
 This method also requires the correct installation of v2ray-core, see above for details.
 
 ```bash
-git clone https://github.com/mzz2017/V2RayA.git
+git clone https://github.com/v2rayA/V2RayA.git
 cd V2RayA/service
 # set goproxy.io as the proxy of go modules
 export GOPROXY=https://goproxy.io
@@ -160,7 +160,7 @@ systemctl status v2ray
 service v2ray status
 ```
 
-Then you can download the installation package in [releases](https://github.com/mzz2017/V2RayA/releases) and install.
+Then you can download the installation package in [releases](https://github.com/v2rayA/V2RayA/releases) and install.
 
 ### docker
 
@@ -170,7 +170,7 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 1. Please install v2ray by yourself and make sure that v2ray and v2ctl are both included in the PATH, otherwise please place the above files in any directory of `echo $PATH`.
 
-2. Download the latest version binary file corresponding to the CPU architecture in [releases](https://github.com/mzz2017/V2RayA/releases), or cross compile yourself.
+2. Download the latest version binary file corresponding to the CPU architecture in [releases](https://github.com/v2rayA/V2RayA/releases), or cross compile yourself.
 
 3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=universal`. The meaning of the above arguments can be found with `v2raya --help`.
 
