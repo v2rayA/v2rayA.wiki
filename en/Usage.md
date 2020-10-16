@@ -33,7 +33,7 @@ After the ready：
 
 ```bash
 # add public key
-wget -qO - http://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
+wget -qO - https://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
 
 # add V2RayA's repository
 echo "deb http://apt.v2raya.mzz.pub/ v2raya main" | sudo tee /etc/apt/sources.list.d/v2raya.list
