@@ -24,6 +24,7 @@ We provide a script to install on Linux:
 ```bash
 # download script
 curl -O https://cdn.jsdelivr.net/gh/v2rayA/v2rayA@master/install/go.sh
+
 # install v2ray-core from jsdelivr
 sudo bash go.sh
 ```
@@ -35,7 +36,7 @@ After the ready：
 wget -qO - http://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
 
 # add V2RayA's repository
-sudo add-apt-repository 'deb http://apt.v2raya.mzz.pub/ v2raya main'
+echo "deb http://apt.v2raya.mzz.pub/ v2raya main" | sudo tee /etc/apt/sources.list.d/v2raya.list
 sudo apt-get update
 
 # install V2RayA
