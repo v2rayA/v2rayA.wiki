@@ -37,10 +37,10 @@ wget -qO - https://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
 
 # add V2RayA's repository
 echo "deb http://apt.v2raya.mzz.pub/ v2raya main" | sudo tee /etc/apt/sources.list.d/v2raya.list
-sudo apt-get update
+sudo apt update
 
 # install V2RayA
-sudo apt-get install v2raya
+sudo apt install v2raya
 ```
 
 With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
