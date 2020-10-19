@@ -8,6 +8,7 @@ V2RayA是一个V2Ray Linux web GUI。
 
 ### TODO
 
++ 支持更多的ss加密
 + TUN设备透明代理
 + 搜索节点
 + 手机端全选
