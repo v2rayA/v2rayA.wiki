@@ -8,11 +8,9 @@ V2RayA是一个V2Ray Linux web GUI。
 
 ### TODO
 
-+ 实现simple-obfs插件
 + TUN设备透明代理
 + 搜索节点
 + 手机端全选
-+ 设置保存有不应该存在的提示
 + 扫码导入
 
 **欢迎参与翻译工作，相关的文件位于`gui/src/locales`，以最新的dev分支为准。**
