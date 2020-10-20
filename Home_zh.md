@@ -11,7 +11,7 @@ V2RayA是一个V2Ray Linux web GUI。
 + TUN设备透明代理
 + 搜索节点
 + 手机端全选
-+ 手机端v2rayA换行问题
++ 手机端routingA换行问题
 
 **欢迎参与翻译工作，相关的文件位于`gui/src/locales`，以最新的dev分支为准。**
 
