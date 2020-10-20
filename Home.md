@@ -10,8 +10,6 @@ We provide a variety of installation methods, see [Usage](Usage).
 
 ### TODO
 
-+ Implement simple-obfs plugin
-+ Embedded v2ray-core
 + TUN device
 
 **Welcome to translate. Related files locate in `gui/src/locales` and branch dev is latest.**
