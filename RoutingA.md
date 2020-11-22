@@ -7,14 +7,14 @@ V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它�
 ```bash
 # customize inbound. we support http, socks
 # 自定义inbound，支持http, socks
-inbound: httpauthin = http(address: 0.0.0.0, port: 1080, user: user1, pass: user1pass, user:user2, pass:user2pass)
-inbound: socksauthin = socks(address: 0.0.0.0, port: 3080, user: 123, pass: 123)
+inbound:httpauthin=http(address: 0.0.0.0, port: 1080, user: user1, pass: user1pass, user:user2, pass:user2pass)
+inbound:socksauthin=socks(address: 0.0.0.0, port: 3080, user: 123, pass: 123)
 
 # customize outbound. we support http,socks,freedom
 # 自定义outbounds，支持http, socks, freedom
-outbound: httpout = http(address: 127.0.0.1, port: 8080, user: 'my-username', pass: 'my-password')
-outbound: socksout = socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
-outbound: special = freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
+outbound:httpout=http(address: 127.0.0.1, port: 8080, user: 'my-username', pass: 'my-password')
+outbound:socksout=socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
+outbound:special=freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
 
 # set default outbound. unsetting it means proxy
 # 设置默认outbound，不设置则默认为proxy
