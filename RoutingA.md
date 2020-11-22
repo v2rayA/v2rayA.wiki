@@ -32,8 +32,8 @@ domain(regexp: \.goo.*\.com$) -> proxy
 domain(geosite: category-ads) -> block
 # target IP rule
 # 目的IP规则
-ip(127.0.0.1) -> direct
-ip(192.168.0.0/16) -> direct
+ip(8.8.8.8) -> direct
+ip(101.97.0.0/16) -> direct
 ip(geoip: private) -> direct
 # source IP rule
 # 源IP规则
