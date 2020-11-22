@@ -35,7 +35,6 @@ domain(geosite: category-ads) -> block
 ip(127.0.0.1) -> direct
 ip(192.168.0.0/16) -> direct
 ip(geoip: private) -> direct
-
 # source IP rule
 # 源IP规则
 source(192.168.0.0/24) -> proxy
