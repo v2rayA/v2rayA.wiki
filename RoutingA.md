@@ -30,11 +30,16 @@ domain(full: dns.google) -> proxy
 domain(contains: facebook) -> proxy
 domain(regexp: \.goo.*\.com$) -> proxy
 domain(geosite: category-ads) -> block
-# IP rule
-# IP规则
+# target IP rule
+# 目的IP规则
 ip(127.0.0.1) -> direct
 ip(192.168.0.0/16) -> direct
 ip(geoip: private) -> direct
+
+# source IP rule
+# 源IP规则
+source(192.168.0.0/24) -> proxy
+source(192.168.50.0/24) -> direct
 
 # multiple domains
 # 多域名规则
@@ -42,6 +47,7 @@ domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
 # multiple IPs
 # 多IP规则
 ip(1.2.3.4, 9.9.9.9, 223.5.5.5) -> direct
+source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 
 # AND rule
 # 同时满足规则
