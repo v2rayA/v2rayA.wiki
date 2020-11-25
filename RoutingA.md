@@ -94,7 +94,6 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 
    default: proxy
 
-   domain(domain:music.126.net)->direct
    # The next line is for android devices, remove it if you don't use android because it may affects the song-listening record.
    domain(regexp:clientlog\d*.music.163.com)->block
    domain(domain:163.com,domain:netease.com) && source(172.16.0.0/12)->direct
@@ -110,7 +109,6 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
 
    default: direct
 
-   domain(domain:music.126.net)->direct
    # The next line is for android devices, remove it if you don't use android because it may affects the song-listening record.
    domain(regexp:clientlog\d*.music.163.com)->block
    domain(domain:163.com,domain:netease.com) && source(172.16.0.0/12)->direct
