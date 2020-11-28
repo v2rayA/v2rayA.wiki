@@ -179,4 +179,3 @@ If docker is available, you can refer to [Docker method](#Docker).
 
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
 
-4. If you install v2raya from archlinuxcn, run `systemctl enable --now v2raya` after installation.
