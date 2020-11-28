@@ -57,6 +57,8 @@ makepkg -si
 
 If it fails when running makepkg, run `sudo pacman -S base-devel` and try again.
 
+If you install v2raya from archlinuxcn, run `systemctl enable --now v2raya` after installation.
+
 With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ## Docker
@@ -176,3 +178,5 @@ If docker is available, you can refer to [Docker method](#Docker).
 3. Start V2rayA service with arguments`--config=V2RAYA_CONFIG_PATH --mode=universal`. The meaning of the above arguments can be found with `v2raya --help`.
 
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
+
+4. If you install v2raya from archlinuxcn, run `systemctl enable --now v2raya` after installation.
