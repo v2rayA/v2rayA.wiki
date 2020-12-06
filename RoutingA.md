@@ -29,12 +29,13 @@ domain(domain: v2raya.mzz.pub) -> socksout
 domain(full: dns.google) -> proxy
 domain(contains: facebook) -> proxy
 domain(regexp: \.goo.*\.com$) -> proxy
-domain(geosite: category-ads) -> block
+domain(geosite:category-ads) -> block
+domain(geosite:cn)->direct
 # target IP rule
 # 目的IP规则
 ip(8.8.8.8) -> direct
 ip(101.97.0.0/16) -> direct
-ip(geoip: private) -> direct
+ip(geoip:private) -> direct
 # source IP rule
 # 源IP规则
 source(192.168.0.0/24) -> proxy
@@ -45,7 +46,7 @@ source(192.168.50.0/24) -> direct
 domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
 # multiple IPs
 # 多IP规则
-ip(1.2.3.4, 9.9.9.9, 223.5.5.5) -> direct
+ip(geoip:cn, geoip:private, 9.9.9.9, 223.5.5.5) -> direct
 source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 
 # AND rule
