@@ -86,6 +86,7 @@ domain(geosite:geolocation-!cn)->proxy
 
 # Use Customized DAT Files (should put the file in correct directory)
 # 使用自定义DAT文件（需要将其放入正确目录）
+# https://github.com/ToutyRater/V2Ray-SiteDAT
 domain(ext:"yourdatfile.dat:yourtag")->direct
 
 ```
