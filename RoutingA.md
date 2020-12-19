@@ -67,6 +67,29 @@ Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.htm
 + 暂不支持转义字符 `\`
 + 越早书写的路由规则将被优先匹配
 
+## common usages
+
+```bash
+# Proxy except CN Sites
+# 大陆白名单模式
+default: proxy
+domain(geosite:cn)->direct
+ip(geoip:private, geoip:cn)->direct
+
+
+# Proxy Only GFWList
+# GFWList模式
+default: direct
+# domain(LoyalsoldierSite.dat:geolocation-!cn)->proxy
+domain(geosite:geolocation-!cn)->proxy
+
+
+# Use Customized DAT Files (should put the file in correct directory)
+# 使用自定义DAT文件（需要将其放入正确目录）
+domain(yourdatfile.dat:yourtag)->direct
+
+```
+
 ## a practical example
 
 This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) to unblock "gray songs" of NeteaseMusic.
