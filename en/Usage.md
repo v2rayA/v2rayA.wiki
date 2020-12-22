@@ -3,7 +3,6 @@
     - [archlinux/manjaro](#archlinuxmanjaro)
 - [Docker](#Docker)
     - [docker](#docker)
-    - [docker-compose](#docker-compose)
 - [Binary file and installation package](#Binary-file-and-installation-package)
 - [Compile and run](#Compile-and-run)
 - [Using on NAS or router](#Using-on-NAS-or-router)
@@ -92,23 +91,10 @@ docker run -d \
 	-p 20170-20172:20170-20172 \
 	--restart=always \
 	--name v2raya \
+	-v /etc/resolv.conf:/etc/resolv.conf \
 	-v /etc/v2raya:/etc/v2raya \
 	mzz2017/v2raya
 ```
-With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
-
-### docker-compose
-
-Pull the source code and deploy using docker-compose.
-
-```bash
-git clone https://github.com/v2rayA/V2RayA.git
-cd V2RayA
-docker-compose up -d --build
-```
-
-If prompted `ERROR: ...Connot start service...container...is not running`, try adding argument`-V`
-
 With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
 
 ## Binary file and installation package
