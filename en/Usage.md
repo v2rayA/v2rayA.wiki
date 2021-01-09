@@ -9,7 +9,7 @@
     - [daemon](#daemon)
     - [docker](#docker)
     - [universal approach](#universal-approach)
-- [Configurable Environment Variables](Configurable-Environment-Variables)
+- [Configurable Environment Variables](#Configurable-Environment-Variables)
 
 ## Install from apt-source or AUR
 
