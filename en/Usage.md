@@ -168,7 +168,7 @@ If docker is available, you can refer to [Docker method](#Docker).
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
 
 
-## Configurable Environment Variables:
+## Configurable Environment Variables
 
 `V2RAYA_ADDRESS`: Listening address (default "0.0.0.0:2017")
 
