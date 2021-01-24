@@ -7,8 +7,9 @@ V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它�
 ```bash
 # customize inbound. we support http, socks
 # 自定义inbound，支持http, socks
-inbound:httpauthin=http(address: 0.0.0.0, port: 1080, user: user1, pass: user1pass, user:user2, pass:user2pass)
-inbound:socksauthin=socks(address: 0.0.0.0, port: 3080, user: 123, pass: 123)
+inbound:httpauthin=http(address: 0.0.0.0, port: 1081, user: user1, pass: user1pass, user:user2, pass:user2pass)
+inbound:socksauthin=socks(address: 0.0.0.0, port: 1082, user: 123, pass: 123)
+inbound:sockslocalin=socks(address: 127.0.0.1, port: 1080)
 
 # customize outbound. we support http,socks,freedom
 # 自定义outbounds，支持http, socks, freedom
