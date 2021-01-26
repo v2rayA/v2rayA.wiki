@@ -170,7 +170,7 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 ## Configurable Environment Variables
 
-`V2RAYA_ADDRESS`: Listening address (default "0.0.0.0:2017")
+`V2RAYA_ADDRESS`: Listening address (default ":::2017")
 
 `V2RAYA_CONFIG`: v2rayA configure directory (default "/etc/v2raya")
 
