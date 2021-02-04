@@ -33,10 +33,10 @@ After the ready：
 
 ```bash
 # add public key
-wget -qO - https://raw.fastgit.org/v2rayA/v2raya-apt/master/key/public-key.asc | sudo apt-key add -
+wget -qO - https://apt.v2raya.mzz.pub/key/public-key.asc | sudo apt-key add -
 
 # add V2RayA's repository
-echo "deb https://raw.fastgit.org/v2rayA/v2raya-apt/master/ v2raya main" | sudo tee /etc/apt/sources.list.d/v2raya.list
+echo "deb https://apt.v2raya.mzz.pub/ v2raya main" | sudo tee /etc/apt/sources.list.d/v2raya.list
 sudo apt update
 
 # install V2RayA
