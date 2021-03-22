@@ -184,4 +184,6 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 `V2RAYA_PASSCHECKROOT`: Skip privilege checking. Use it only when you cannot start v2raya but confirm you have root
 
+`V2RAYA_VERBOSE`: Mixedly print the log of v2rayA and v2ray-core
+
 `V2RAYA_RESET_PASSWORD`: Reset password
