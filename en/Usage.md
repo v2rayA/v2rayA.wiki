@@ -186,3 +186,5 @@ If docker is available, you can refer to [Docker method](#Docker).
 `V2RAYA_VERBOSE`: Mixedly print the log of v2rayA and v2ray-core
 
 `V2RAYA_RESET_PASSWORD`: Reset password
+
+`V2RAYA_VERBOSE`: Detailed log
