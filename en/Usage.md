@@ -50,6 +50,10 @@ With V2RayA service running, visit the port 2017 to enjoy it (such as http://loc
 v2raya has been released in AUR:
 
 ```bash
+# install v2ray
+sudo pacman -S v2ray
+
+# install v2raya
 git clone https://aur.archlinux.org/v2raya.git /tmp/v2raya
 cd /tmp/v2raya
 makepkg -si
