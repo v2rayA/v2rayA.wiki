@@ -51,7 +51,7 @@ v2raya has been released in AUR:
 
 ```bash
 # install v2ray
-sudo pacman -S v2ray
+sudo pacman -Sy v2ray
 
 # install v2raya
 git clone https://aur.archlinux.org/v2raya.git /tmp/v2raya
