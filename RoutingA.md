@@ -55,6 +55,11 @@ source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 ip(geoip:cn) && port(80) && user(mzz2017@tuta.io) -> direct
 ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
 ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
+
+# inbound routing
+# inbound 路由
+inboundTag(httpauthin,socksauthin) -> direct
+inboundTag(sockslocalin) -> special
 ```
 
 Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.html) for related concepts.
