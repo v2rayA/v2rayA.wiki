@@ -97,7 +97,20 @@ ip(91.108.4.0/22,91.108.8.0/22,91.108.56.0/22,95.161.64.0/20,149.154.160.0/22,14
 # 使用自定义DAT文件（需要将其放入正确目录）
 # https://github.com/onplus/v2ray-SiteDAT
 domain(ext:"yourdatfile.dat:yourtag")->direct
+```
 
+```bash
+# Inbound with authorization and routing
+# 带认证和路由的端口
+# Use "Proxy Only GFWList" mode
+# 使用 GFWList 模式
+default: direct
+
+inbound: socksauthin=socks(address: 0.0.0.0, port: 1080, user: 123, pass: 123)
+inbound: httpauthin=http(address: 0.0.0.0, port: 1081, user: 123, pass: 123)
+
+domain(geosite:geolocation-!cn)->proxy
+inboundTag(socksauthin, httpauthin)->direct
 ```
 
 ## a practical example
