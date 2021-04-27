@@ -50,16 +50,17 @@ domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
 ip(geoip:cn, geoip:private, 9.9.9.9, 223.5.5.5) -> direct
 source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 
+# inbound routing
+# inbound 路由
+inboundTag(httpauthin, socksauthin) -> direct
+inboundTag(sockslocalin) -> special
+
 # AND rule
 # 同时满足规则
 ip(geoip:cn) && port(80) && user(mzz2017@tuta.io) -> direct
 ip(8.8.8.8) && network(tcp, udp) && port(1-1023, 8443) -> proxy
 ip(1.1.1.1) && protocol(http) && source(10.0.0.1, 172.20.0.0/16) -> direct
 
-# inbound routing
-# inbound 路由
-inboundTag(httpauthin,socksauthin) -> direct
-inboundTag(sockslocalin) -> special
 ```
 
 Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.html) for related concepts.
