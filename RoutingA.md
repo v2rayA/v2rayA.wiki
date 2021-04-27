@@ -17,8 +17,8 @@ outbound:httpout=http(address: 127.0.0.1, port: 8080, user: 'my-username', pass:
 outbound:socksout=socks(address: 127.0.0.1, port: 10800, user: "my-username", pass: "my-password")
 outbound:special=freedom(domainStrategy: AsIs, redirect: "127.0.0.1:3366", userLevel: 0)
 
-# set default outbound. unsetting it means proxy
-# 设置默认outbound，不设置则默认为proxy
+# set default outbound. unsetting it means proxy (this option only applies to preset inbounds)
+# 设置默认outbound，不设置则默认为proxy （该选项只作用于默认入站）
 default: httpout
 
 # proxy, block and direct are preset outbounds
