@@ -78,6 +78,7 @@ docker run -d \
 	--privileged \
 	--network=host \
 	--name v2raya \
+        -v /lib/modules:/lib/modules \
 	-v /etc/resolv.conf:/etc/resolv.conf \
 	-v /etc/v2raya:/etc/v2raya \
 	mzz2017/v2raya
