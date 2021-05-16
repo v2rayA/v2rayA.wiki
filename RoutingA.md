@@ -50,8 +50,8 @@ domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
 ip(geoip:cn, geoip:private, 9.9.9.9, 223.5.5.5) -> direct
 source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 
-# inbound routing
-# inbound 路由
+# inbound rule
+# inbound 规则
 inboundTag(httpauthin, socksauthin) -> direct
 inboundTag(sockslocalin) -> special
 
