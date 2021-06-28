@@ -80,13 +80,14 @@ Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.htm
 # Proxy except CN Sites
 # 大陆白名单模式
 default: proxy
-domain(geosite:cn)->direct
+domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 ip(geoip:private, geoip:cn)->direct
 
 
 # Proxy Only GFWList
 # GFWList模式
 default: direct
+domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 # domain(ext:"LoyalsoldierSite.dat:geolocation-!cn")->proxy
 domain(geosite:geolocation-!cn)->proxy
 # telegram
