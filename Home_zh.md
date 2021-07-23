@@ -1,6 +1,6 @@
 V2RayA是一个V2Ray Linux web GUI。
 
-**Telegram中文交流群: <https://t.me/v2raya_zh>**
+**Telegram中文交流群: <https://t.me/v2raya_cn>**
 
 ### 开始使用
 
