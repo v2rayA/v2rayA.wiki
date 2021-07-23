@@ -8,9 +8,5 @@ Other languages: [简体中文](Home_zh)
 
 We provide a variety of installation methods, see [Usage](Usage).
 
-### TODO
-
-+ TUN device
-
 **Welcome to translate. Related files locate in `gui/src/locales` and branch dev is latest.**
 
