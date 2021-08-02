@@ -2,7 +2,7 @@
 
 ## Before start
 
-Some utils is needed:
+Some utils are needed:
 
 ```bash
 opkg update
