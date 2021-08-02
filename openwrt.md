@@ -55,10 +55,10 @@ cp v2ray-core/v2ray v2ray-core/v2ctl /usr/bin
    	use dns logger
    }
    start() {
-   	start-stop-daemon -b -S -m -p "${PIDFILE}" -x $command
+   	start-stop-daemon -b -S -m -p "\${PIDFILE}" -x \$command
    }
    stop() {
-   	start-stop-daemon -K -p "${PIDFILE}"
+   	start-stop-daemon -K -p "\${PIDFILE}"
    }
    EOF
    
