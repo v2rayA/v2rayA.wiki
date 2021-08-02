@@ -9,6 +9,7 @@
     - [daemon](#daemon)
     - [docker](#docker)
     - [universal approach](#universal-approach)
+    - [openwrt](#openwrt)
 - [Configurable Environment Variables](#Configurable-Environment-Variables)
 
 ## Install from apt-source or AUR
@@ -171,6 +172,9 @@ If docker is available, you can refer to [Docker method](#Docker).
 
    Replace the above V2RAYA_CONFIG_PATH with a path that you have permission to read and write, and you like.
 
+### openwrt
+
+[openwrt](openwrt)
 
 ## Configurable Environment Variables
 
