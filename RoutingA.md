@@ -82,6 +82,8 @@ Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.htm
 default: proxy
 # scholar sites
 domain(geosite:google-scholar)->proxy
+# foreign domain names are given priority to proxy even if they have Chinese IPs
+domain(geolocation-!cn)->proxy
 domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 ip(geoip:private, geoip:cn)->direct
 
