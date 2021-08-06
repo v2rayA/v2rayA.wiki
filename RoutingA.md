@@ -84,7 +84,7 @@ default: proxy
 domain(geosite:google-scholar)->proxy
 # foreign domain names should be given priority to proxy even if they have Chinese IPs
 # domain(ext:"LoyalsoldierSite.dat:geolocation-!cn")->proxy
-domain(geolocation-!cn)->proxy
+domain(geosite:geolocation-!cn)->proxy
 domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 ip(geoip:private, geoip:cn)->direct
 
