@@ -47,7 +47,8 @@ source(192.168.50.0/24) -> direct
 domain(contains: google, domain: www.twitter.com, domain: mzz.pub) -> proxy
 # multiple IPs
 # 多IP规则
-ip(geoip:cn, geoip:private, 9.9.9.9, 223.5.5.5) -> direct
+ip(geoip:cn, geoip:private) -> direct
+ip(9.9.9.9, 223.5.5.5) -> direct
 source(192.168.0.6, 192.168.0.10, 192.168.0.15) -> direct
 
 # inbound rule
