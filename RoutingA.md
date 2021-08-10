@@ -81,12 +81,13 @@ Check the [*[V2Ray-Routing]*](https://www.v2ray.com/en/configuration/routing.htm
 # Proxy except CN Sites
 # 大陆白名单模式
 default: proxy
-# scholar sites
-domain(geosite:google-scholar)->proxy
 # foreign domain names should be given priority to proxy even if they have Chinese IPs
 # domain(ext:"LoyalsoldierSite.dat:geolocation-!cn")->proxy
 domain(geosite:geolocation-!cn)->proxy
-domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
+# scholar sites
+domain(geosite:google-scholar)->proxy
+domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
+domain(geosite:cn)->direct
 ip(geoip:private, geoip:cn)->direct
 
 
@@ -118,6 +119,8 @@ default: direct
 inbound: socksauthin=socks(address: 0.0.0.0, port: 1080, user: 123, pass: 123)
 inbound: httpauthin=http(address: 0.0.0.0, port: 1081, user: 123, pass: 123)
 
+domain(geosite:google-scholar)->proxy
+domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 domain(geosite:geolocation-!cn)->proxy
 inboundTag(socksauthin, httpauthin)->direct
 ```
@@ -155,9 +158,10 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    domain(domain:163.com,domain:netease.com) && source(172.16.0.0/12)->direct
    domain(domain:163.com,domain:netease.com)->unblockneteasemusic
 
-   domain(geosite:cn)->direct
+   domain(geosite:geolocation-!cn)->proxy
+   domain(geosite:google-scholar)->proxy
+   domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
    ip(geoip:private, geoip:cn)->direct
-
    ```
    **based on "Proxy Only GFWList"**（基于GFWList模式）：
    ```bash
