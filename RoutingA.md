@@ -89,8 +89,9 @@ domain(geosite:google-scholar)->proxy
 domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 domain(geosite:cn)->direct
 ip(geoip:private, geoip:cn)->direct
+```
 
-
+```bash
 # Proxy Only GFWList
 # GFWList模式
 default: direct
@@ -101,8 +102,9 @@ domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 domain(geosite:geolocation-!cn)->proxy
 # telegram
 ip(91.108.4.0/22,91.108.8.0/22,91.108.56.0/22,95.161.64.0/20,149.154.160.0/22,149.154.164.0/22)->proxy
+```
 
-
+```bash
 # Use Customized DAT Files (should put the file in correct directory)
 # 使用自定义DAT文件（需要将其放入正确目录）
 # https://github.com/onplus/v2ray-SiteDAT
@@ -123,6 +125,24 @@ domain(geosite:google-scholar)->proxy
 domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 domain(geosite:geolocation-!cn)->proxy
 inboundTag(socksauthin, httpauthin)->direct
+```
+
+
+```bash
+# Traffic from different inbound ports goes to different outbound ports
+# 不同inbound流量走不同的outbound
+inbound: crawlerin = http(address:127.0.0.1,port:30001)
+inbound: crawlerin2 = http(address:127.0.0.1,port:30002)
+inbound: crawlerin3 = http(address:127.0.0.1,port:30003)
+inbound: crawlerin4 = http(address:127.0.0.1,port:30004)
+
+default: proxy
+
+inboundTag(crawlerin)->crawler
+inboundTag(crawlerin2)->crawler2
+inboundTag(crawlerin3)->crawler3
+inboundTag(crawlerin4)->crawler4
+
 ```
 
 ## a practical example
