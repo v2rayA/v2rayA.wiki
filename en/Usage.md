@@ -191,6 +191,8 @@ If docker is available, you can refer to [Docker method](#Docker).
 
 `V2RAYA_PLUGINLISTENPORT`: Plugin outbound port (default 32346)
 
+`V2RAYA_FORCE_IPV6_ON`: force turn ipv6 support on
+
 `V2RAYA_PASSCHECKROOT`: Skip privilege checking. Use it only when you cannot start v2raya but confirm you have root privilege
 
 `V2RAYA_VERBOSE`: Detailed log mixing the log of v2rayA and v2ray-core
