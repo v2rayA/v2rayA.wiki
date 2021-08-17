@@ -32,15 +32,27 @@ domain(contains: facebook) -> proxy
 domain(regexp: \.goo.*\.com$) -> proxy
 domain(geosite:category-ads) -> block
 domain(geosite:cn)->direct
+
 # target IP rule
 # 目的IP规则
 ip(8.8.8.8) -> direct
 ip(101.97.0.0/16) -> direct
 ip(geoip:private) -> direct
+
 # source IP rule
 # 源IP规则
 source(192.168.0.0/24) -> proxy
 source(192.168.50.0/24) -> direct
+
+# target port rule
+# 目的端口规则
+port(80) -> direct
+port(10080-30000) -> direct
+
+# source port rule
+# 源端口规则
+sourcePort(38563) -> direct
+sourcePort(10080-30000) -> direct
 
 # multiple domains
 # 多域名规则
