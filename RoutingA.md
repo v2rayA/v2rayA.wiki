@@ -110,9 +110,10 @@ default: direct
 # scholar sites
 domain(geosite:google-scholar)->proxy
 domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
-# domain(ext:"LoyalsoldierSite.dat:geolocation-!cn")->proxy
+# domain(ext:"LoyalsoldierSite.dat:gfw", ext:"LoyalsoldierSite.dat:greatfire")->proxy
 domain(geosite:geolocation-!cn)->proxy
 # telegram
+# ip(ext:"LoyalsoldierSite.dat:telegram")->proxy
 ip(91.108.4.0/22,91.108.8.0/22,91.108.56.0/22,95.161.64.0/20,149.154.160.0/22,149.154.164.0/22)->proxy
 ```
 
