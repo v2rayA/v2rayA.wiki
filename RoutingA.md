@@ -127,16 +127,9 @@ domain(ext:"yourdatfile.dat:yourtag")->direct
 ```bash
 # Inbound with authorization and routing
 # 带认证和路由的端口
-# Use "Proxy Only GFWList" mode
-# 使用 GFWList 模式
-default: direct
-
 inbound: socksauthin=socks(address: 0.0.0.0, port: 1080, user: 123, pass: 123)
 inbound: httpauthin=http(address: 0.0.0.0, port: 1081, user: 123, pass: 123)
 
-domain(geosite:google-scholar)->proxy
-domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
-domain(geosite:geolocation-!cn)->proxy
 inboundTag(socksauthin, httpauthin)->direct
 ```
 
@@ -148,8 +141,6 @@ inbound: crawlerin = http(address:127.0.0.1,port:30001)
 inbound: crawlerin2 = http(address:127.0.0.1,port:30002)
 inbound: crawlerin3 = http(address:127.0.0.1,port:30003)
 inbound: crawlerin4 = http(address:127.0.0.1,port:30004)
-
-default: proxy
 
 inboundTag(crawlerin)->crawler
 inboundTag(crawlerin2)->crawler2
