@@ -42,6 +42,9 @@ sudo apt update
 
 # install V2RayA
 sudo apt install v2raya
+
+# start v2raya
+systemctl start v2raya
 ```
 
 With V2RayA service running, visit the port 2017 to enjoy it (such as http://localhost:2017).
@@ -58,6 +61,9 @@ sudo pacman -Sy v2ray
 git clone https://aur.archlinux.org/v2raya.git /tmp/v2raya
 cd /tmp/v2raya
 makepkg -si
+
+# start v2raya
+systemctl start v2raya
 ```
 
 If it fails when running makepkg, run `sudo pacman -S base-devel` and try again.
