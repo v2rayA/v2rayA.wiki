@@ -38,7 +38,7 @@ cp v2ray-core/v2ray v2ray-core/v2ctl /usr/bin
 2. Install Binary:
 
    ```bash
-   wget -O /usr/bin/v2raya https://apt.v2raya.mzz.pub/pool/main/v/v2raya/v2raya_linux_amd64_v${latest_version}
+   wget -O /usr/bin/v2raya https://apt.v2raya.mzz.pub/pool/main/v/v2raya/v2raya_linux_x64_v${latest_version}
    chmod +x /usr/bin/v2raya
    ```
 
