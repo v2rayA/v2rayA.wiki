@@ -100,6 +100,7 @@ domain(geosite:geolocation-!cn)->proxy
 domain(geosite:google-scholar)->proxy
 domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
 domain(geosite:cn)->direct
+ip(geoip:hk,geoip:mo)->proxy
 ip(geoip:private, geoip:cn)->direct
 ```
 
@@ -185,6 +186,7 @@ This example shows you how to use [nondanee/UnblockNeteaseMusic](https://github.
    domain(geosite:geolocation-!cn)->proxy
    domain(geosite:google-scholar)->proxy
    domain(geosite:cn, geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
+   ip(geoip:hk,geoip:mo)->proxy
    ip(geoip:private, geoip:cn)->direct
    ```
    **based on "Proxy Only GFWList"**（基于GFWList模式）：
