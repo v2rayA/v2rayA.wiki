@@ -7,7 +7,7 @@ Some utils are needed:
 ```bash
 opkg update
 opkg install ca-certificates wget unzip tar curl
-opkg install kmod-ipt-nat6 iptables-mod-tproxy iptables-mod-filter
+opkg install kmod-ipt-nat6 iptables-mod-tproxy iptables-mod-filter iptables-mod-conntrack-extra iptables-mod-extra
 ```
 
 ## Install v2ray-core
