@@ -1,3 +1,6 @@
+# It will be moved to [v2raya.org](https://v2raya.org/docs/manual/routinga/) in the future
+# 文档将被移至 [v2raya.org](https://v2raya.org/docs/manual/routinga/)
+
 You can use RoutingA to write routing, which is a v2ray routing markup language that can be compiled into json format supported by v2ray-core.
 
 V2RayA可使用RoutingA书写路由，这是一种v2ray路由标记语言，它可被编译为v2ray-core所支持的json格式。
